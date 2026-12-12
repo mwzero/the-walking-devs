@@ -8,7 +8,7 @@ layout: default
     <p class="hero-description">An office full of zombies trying to get work done with AI.</p>
     <a class="hero-link" href="#episodes">Explore the episodes</a>
   </div>
-  <img class="cast" src="{{ '/images/01-chronicles-from-the-ai-apocalypse.png' | relative_url }}" width="1280" height="853" fetchpriority="high" alt="A team of zombie IT workers reaches toward the camera in a glass-walled office.">
+  <img class="cast" src="{{ site.social_image | relative_url }}" width="{{ site.social_image_width }}" height="{{ site.social_image_height }}" fetchpriority="high" alt="{{ site.social_image_alt | escape }}">
 </section>
 
 {% assign episodes = site.pages | where: 'layout', 'episode' | sort: 'episode' %}

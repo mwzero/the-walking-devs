@@ -1,10 +1,11 @@
 title: The Walking Devs
 description: An illustrated series about an office full of zombies trying to get work done with AI.
 social_title: The Walking Devs – Chronicles from the AI Apocalypse
-social_image: /images/01-chronicles-from-the-ai-apocalypse.png
-social_image_alt: A team of zombie IT workers reaches toward the camera in a glass-walled office.
-social_image_width: 1280
-social_image_height: 853
+social_image: /images/landing-hero.jpg
+social_image_alt: Zombie IT coworkers work late around a desk in a glass-walled office.
+social_image_width: 1536
+social_image_height: 1024
+social_image_type: image/jpeg
 url: https://mwzero.github.io
 baseurl: /the-walking-devs
 markdown: kramdown
