@@ -1,3 +1,10 @@
+---
+layout: "episode"
+title: "The Agent Who Called a Meeting"
+episode: 3
+description: "The agent finds two hours of free time and books a meeting to discuss saving it."
+permalink: "/episodes/03-the-agent-who-called-a-meeting.html"
+---
 # 🧟 THE WALKING DEVS – Chronicles from the AI Apocalypse
 
 ## Episode 03 – The Agent Who Called a Meeting

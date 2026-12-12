@@ -1,3 +1,10 @@
+---
+layout: "episode"
+title: "Please Approve All"
+episode: 6
+description: "A second agent arrives to clear the approval queue. It has one request."
+permalink: "/episodes/06-please-approve-all.html"
+---
 # 🧟 THE WALKING DEVS – Chronicles from the AI Apocalypse
 
 ## Episode 06 – Please Approve All

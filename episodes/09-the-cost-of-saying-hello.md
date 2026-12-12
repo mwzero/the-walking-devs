@@ -1,3 +1,10 @@
+---
+layout: "episode"
+title: "The Cost of Saying Hello"
+episode: 9
+description: "Five agents collaborate on five words. Finance gets the bill."
+permalink: "/episodes/09-the-cost-of-saying-hello.html"
+---
 # 🧟 THE WALKING DEVS – Chronicles from the AI Apocalypse
 
 ## Episode 09 – The Cost of Saying Hello

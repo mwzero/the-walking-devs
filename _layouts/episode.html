@@ -1,0 +1,22 @@
+---
+layout: default
+---
+{% assign episodes = site.pages | where: 'layout', 'episode' | sort: 'episode' %}
+{% assign previous_number = page.episode | minus: 1 %}
+{% assign next_number = page.episode | plus: 1 %}
+{% assign previous = episodes | where: 'episode', previous_number | first %}
+{% assign next = episodes | where: 'episode', next_number | first %}
+<div class="reading-shell">
+  <a class="archive-link" href="{{ '/' | relative_url }}#episodes">All episodes</a>
+  <article class="story">
+    {{ content }}
+  </article>
+  <nav class="episode-navigation" aria-label="Episode navigation">
+    {% if previous %}
+      <a href="{{ previous.url | relative_url }}"><span>Previous episode</span>{{ previous.title | escape }}</a>
+    {% endif %}
+    {% if next %}
+      <a href="{{ next.url | relative_url }}" rel="next"><span>Next episode</span>{{ next.title | escape }}</a>
+    {% endif %}
+  </nav>
+</div>

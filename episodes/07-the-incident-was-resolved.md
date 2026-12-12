@@ -1,3 +1,10 @@
+---
+layout: "episode"
+title: "The Incident Was Resolved"
+episode: 7
+description: "The dashboard is green. The Network Engineer is still on 5G."
+permalink: "/episodes/07-the-incident-was-resolved.html"
+---
 # 🧟 THE WALKING DEVS – Chronicles from the AI Apocalypse
 
 ## Episode 07 – The Incident Was Resolved

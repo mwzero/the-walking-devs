@@ -1,0 +1,35 @@
+---
+layout: default
+---
+<section class="shell hero" aria-labelledby="series-title">
+  <div class="hero-copy">
+    <h1 id="series-title">The Walking<br>Devs</h1>
+    <p class="hero-subtitle">Chronicles from the AI Apocalypse</p>
+    <p class="hero-description">An office full of zombies trying to get work done with AI.</p>
+    <a class="hero-link" href="#episodes">Explore the episodes</a>
+  </div>
+  <img class="cast" src="{{ '/images/01-chronicles-from-the-ai-apocalypse.png' | relative_url }}" width="1280" height="853" fetchpriority="high" alt="A team of zombie IT workers reaches toward the camera in a glass-walled office.">
+</section>
+
+{% assign episodes = site.pages | where: 'layout', 'episode' | sort: 'episode' %}
+<section id="episodes" class="shell archive" aria-labelledby="archive-title">
+  <div class="archive-heading">
+    <h2 id="archive-title">Episodes</h2>
+    <a href="{{ episodes.first.url | relative_url }}">Start with episode 01</a>
+  </div>
+  <ol class="episode-grid">
+    {% for episode in episodes %}
+      <li>
+        <a class="episode-card" href="{{ episode.url | relative_url }}">
+          {% assign image = episode.url | split: '/' | last | replace: '.html', '.png' | prepend: '/images/' %}
+          <img class="card-image" src="{{ image | relative_url }}" width="1536" height="1024" alt="" loading="lazy" decoding="async">
+          <div class="card-copy">
+            <p class="episode-number">Episode {% if episode.episode < 10 %}0{% endif %}{{ episode.episode }}</p>
+            <h3>{{ episode.title | escape }}</h3>
+            <p>{{ episode.description | escape }}</p>
+          </div>
+        </a>
+      </li>
+    {% endfor %}
+  </ol>
+</section>

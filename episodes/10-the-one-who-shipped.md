@@ -1,3 +1,10 @@
+---
+layout: "episode"
+title: "The One Who Shipped"
+episode: 10
+description: "IT Operations hands over the open tickets and catches the train."
+permalink: "/episodes/10-the-one-who-shipped.html"
+---
 # 🧟 THE WALKING DEVS – Chronicles from the AI Apocalypse
 
 ## Episode 10 – The One Who Shipped

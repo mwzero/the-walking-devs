@@ -1,3 +1,10 @@
+---
+layout: "episode"
+title: "The Demo That Wouldn’t Die"
+episode: 2
+description: "Thirty perfect test receipts meet one real taxi receipt."
+permalink: "/episodes/02-the-demo-that-wouldnt-die.html"
+---
 # 🧟 THE WALKING DEVS – Chronicles from the AI Apocalypse
 
 ## Episode 02 – The Demo That Wouldn’t Die

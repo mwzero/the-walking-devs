@@ -1,3 +1,10 @@
+---
+layout: "episode"
+title: "The Customers Who Multiplied"
+episode: 5
+description: "The dashboard says customers tripled. The DBA opens the query."
+permalink: "/episodes/05-the-customers-who-multiplied.html"
+---
 # 🧟 THE WALKING DEVS – Chronicles from the AI Apocalypse
 
 ## Episode 05 – The Customers Who Multiplied

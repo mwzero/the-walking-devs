@@ -1,3 +1,10 @@
+---
+layout: "episode"
+title: "The Manual of the Dead"
+episode: 4
+description: "The onboarding chatbot sends a new hire to a long-closed office, complete with directions and a citation."
+permalink: "/episodes/04-the-manual-of-the-dead.html"
+---
 # 🧟 THE WALKING DEVS – Chronicles from the AI Apocalypse
 
 ## Episode 04 – The Manual of the Dead

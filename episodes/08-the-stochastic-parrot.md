@@ -1,3 +1,10 @@
+---
+layout: "episode"
+title: "The Stochastic Parrot"
+episode: 8
+description: "The model can build a Cancel button. The Dev asks what cancel actually means."
+permalink: "/episodes/08-the-stochastic-parrot.html"
+---
 # 🧟 THE WALKING DEVS – Chronicles from the AI Apocalypse
 
 ## Episode 08 – The Stochastic Parrot

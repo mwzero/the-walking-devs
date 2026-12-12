@@ -1,3 +1,10 @@
+---
+layout: "episode"
+title: "Chronicles from the AI Apocalypse"
+episode: 1
+description: "Everyone can talk tokens per second. Then someone asks what they’ve built."
+permalink: "/episodes/01-chronicles-from-the-ai-apocalypse.html"
+---
 # 🧟 THE WALKING DEVS - Chronicles from the AI Apocalypse
 
 Once upon a time, there was a world where people designed architectures, wrote code, solved problems, and even invented entirely new things.  
