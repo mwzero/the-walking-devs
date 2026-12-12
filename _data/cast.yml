@@ -1,0 +1,44 @@
+- role: Dev
+  portrait: 0% 0%
+  alt: Curly-haired zombie in thick glasses and a dark zip hoodie.
+  description: The model can build a Cancel button. He figures his job is safe as long as somebody has to decide what Cancel means.
+
+- role: Software Architect
+  portrait: 50% 0%
+  alt: Zombie with a messy top bun and a worn beige cardigan.
+  description: AI will give her ten architectures before lunch. She’ll pick the one the team can debug at 3 a.m.
+
+- role: DBA
+  portrait: 100% 0%
+  alt: Balding zombie with a gray beard and round glasses.
+  description: AI will write the SQL. He’ll explain why three orders can still belong to one customer.
+
+- role: DevOps
+  portrait: 0% 50%
+  alt: Zombie with long wavy hair and glasses perched on her head.
+  description: AI will generate the release pipeline. She’ll spend Friday afternoon explaining why the deploy can wait until Monday.
+
+- role: IT Operations
+  portrait: 50% 50%
+  alt: Curly-haired zombie with black headphones around his neck.
+  description: AI will write the handover. He might finally catch the 6:07 train.
+
+- role: Security
+  portrait: 100% 50%
+  alt: Bearded zombie in a dark hood.
+  description: The help desk gets an AI agent. He gets a queue of his own, with 201 requests to approve.
+
+- role: AI Engineer
+  portrait: 0% 100%
+  alt: Slim zombie with tousled hair and rectangular black glasses.
+  description: Five agents will collaborate to say “Thanks.” He’ll get to explain all five charges to Finance.
+
+- role: Solution Architect
+  portrait: 50% 100%
+  alt: Dark-bearded zombie holding an architecture printout.
+  description: AI will draw the integrations. He’ll still have to find out who owns the CRM.
+
+- role: Network Engineer
+  portrait: 100% 100%
+  alt: Zombie in a dark baseball cap with a blue Ethernet cable.
+  description: AI will announce that the outage is over. He’ll read the good news on 5G.

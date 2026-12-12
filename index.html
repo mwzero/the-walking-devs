@@ -13,7 +13,7 @@ layout: default
 
 {% assign episodes = site.pages | where: 'layout', 'episode' | sort: 'episode' %}
 <section id="episodes" class="shell archive" aria-labelledby="archive-title">
-  <div class="archive-heading">
+  <div class="section-heading">
     <h2 id="archive-title">Episodes</h2>
     <a href="{{ episodes.first.url | relative_url }}">Start with episode 01</a>
   </div>
@@ -32,4 +32,21 @@ layout: default
       </li>
     {% endfor %}
   </ol>
+</section>
+
+<section id="cast" class="shell cast-section" aria-labelledby="cast-title">
+  <div class="section-heading">
+    <h2 id="cast-title">Meet the cast</h2>
+  </div>
+  <ul class="cast-grid" role="list">
+    {% for member in site.data.cast %}
+      <li class="cast-card">
+        <div class="cast-portrait" style="--portrait-position: {{ member.portrait }}" role="img" aria-label="{{ member.alt | escape }}"></div>
+        <div class="cast-copy">
+          <h3>{{ member.role | escape }}</h3>
+          <p>{{ member.description | escape }}</p>
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
 </section>
