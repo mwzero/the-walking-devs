@@ -4,6 +4,9 @@ title: "The Agent Who Called a Meeting"
 episode: 3
 description: "The agent finds two hours of free time and books a meeting to discuss saving it."
 permalink: "/episodes/03-the-agent-who-called-a-meeting.html"
+image_alt: "In a glass-walled office corridor, a zombie AI engineer points to a recurring “Reducing Meetings” card on a packed wall calendar while two tired coworkers look on."
+image_width: 1536
+image_height: 1024
 ---
 # 🧟 THE WALKING DEVS – Chronicles from the AI Apocalypse
 

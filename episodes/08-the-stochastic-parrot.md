@@ -4,6 +4,9 @@ title: "The Stochastic Parrot"
 episode: 8
 description: "The model can build a Cancel button. The Dev asks what cancel actually means."
 permalink: "/episodes/08-the-stochastic-parrot.html"
+image_alt: "The zombie Dev puts a hand on a parcel beside a prototype Cancel order button while colleagues from Finance and Support look at him across the workbench."
+image_width: 1536
+image_height: 1024
 ---
 # 🧟 THE WALKING DEVS – Chronicles from the AI Apocalypse
 

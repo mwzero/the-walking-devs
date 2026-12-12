@@ -4,6 +4,9 @@ title: "Please Approve All"
 episode: 6
 description: "A second agent arrives to clear the approval queue. It has one request."
 permalink: "/episodes/06-please-approve-all.html"
+image_alt: "A hooded zombie security engineer hesitates over his mouse. His monitor shows 201 pending approvals, including “May I approve requests?”"
+image_width: 1536
+image_height: 1024
 ---
 # 🧟 THE WALKING DEVS – Chronicles from the AI Apocalypse
 

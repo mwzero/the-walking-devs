@@ -4,6 +4,9 @@ title: "The Customers Who Multiplied"
 episode: 5
 description: "The dashboard says customers tripled. The DBA opens the query."
 permalink: "/episodes/05-the-customers-who-multiplied.html"
+image_alt: "A zombie DBA lays out three paper orders under one customer folder while a monitor announces “300 CUSTOMERS” and a Solution Architect holds up a chart."
+image_width: 1536
+image_height: 1024
 ---
 # 🧟 THE WALKING DEVS – Chronicles from the AI Apocalypse
 

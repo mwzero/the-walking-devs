@@ -4,6 +4,9 @@ title: "The Cost of Saying Hello"
 episode: 9
 description: "Five agents collaborate on five words. Finance gets the bill."
 permalink: "/episodes/09-the-cost-of-saying-hello.html"
+image_alt: "A zombie AI engineer looks down at a long invoice beside five monitors. The brightest screen displays the short message “Thanks, we got your request.”"
+image_width: 1536
+image_height: 1024
 ---
 # 🧟 THE WALKING DEVS – Chronicles from the AI Apocalypse
 

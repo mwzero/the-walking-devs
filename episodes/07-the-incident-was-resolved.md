@@ -4,6 +4,9 @@ title: "The Incident Was Resolved"
 episode: 7
 description: "The dashboard is green. The Network Engineer is still on 5G."
 permalink: "/episodes/07-the-incident-was-resolved.html"
+image_alt: "A zombie Network Engineer checks his phone in a glass office corridor. The screen says “INCIDENT RESOLVED” while the phone still shows a 5G connection."
+image_width: 1536
+image_height: 1024
 ---
 # 🧟 THE WALKING DEVS – Chronicles from the AI Apocalypse
 

@@ -4,6 +4,9 @@ title: "The Manual of the Dead"
 episode: 4
 description: "The onboarding chatbot sends a new hire to a long-closed office, complete with directions and a citation."
 permalink: "/episodes/04-the-manual-of-the-dead.html"
+image_alt: "A zombie developer holds up a manual dated 2017 beside a confused new hire at the padlocked entrance to a deserted badge pickup desk."
+image_width: 1536
+image_height: 1024
 ---
 # 🧟 THE WALKING DEVS – Chronicles from the AI Apocalypse
 

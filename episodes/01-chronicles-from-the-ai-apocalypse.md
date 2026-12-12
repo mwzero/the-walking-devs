@@ -4,6 +4,9 @@ title: "Chronicles from the AI Apocalypse"
 episode: 1
 description: "Everyone can talk tokens per second. Then someone asks what they’ve built."
 permalink: "/episodes/01-chronicles-from-the-ai-apocalypse.html"
+image_alt: "A group of zombie developers, architects and IT specialists reach toward the camera in a glass-walled office with a Kanban board."
+image_width: 1280
+image_height: 853
 ---
 # 🧟 THE WALKING DEVS - Chronicles from the AI Apocalypse
 

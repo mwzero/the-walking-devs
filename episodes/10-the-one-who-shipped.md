@@ -4,6 +4,9 @@ title: "The One Who Shipped"
 episode: 10
 description: "IT Operations hands over the open tickets and catches the train."
 permalink: "/episodes/10-the-one-who-shipped.html"
+image_alt: "IT Operations shuts his laptop and picks up his bag while the zombie Dev looks on beside a monitor showing a shift handover."
+image_width: 1536
+image_height: 1024
 ---
 # 🧟 THE WALKING DEVS – Chronicles from the AI Apocalypse
 

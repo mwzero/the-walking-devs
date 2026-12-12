@@ -4,6 +4,9 @@ title: "The Demo That Wouldn’t Die"
 episode: 2
 description: "Thirty perfect test receipts meet one real taxi receipt."
 permalink: "/episodes/02-the-demo-that-wouldnt-die.html"
+image_alt: "The Dev presents a row of pristine sample receipts as IT Operations puts down a crumpled taxi receipt and the Software Architect looks on skeptically."
+image_width: 1536
+image_height: 1024
 ---
 # 🧟 THE WALKING DEVS – Chronicles from the AI Apocalypse
 
