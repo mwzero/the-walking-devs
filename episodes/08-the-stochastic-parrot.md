@@ -16,7 +16,7 @@ The AI Engineer showed the team a **Cancel order** button the LLM had built in s
 
 Someone asked the Dev how long he thought he had left as an application developer.
 
-💬 “It’ll never take my job. It’s a stochastic parrot. It’s seen plenty of code. It still has to ask us what this app is supposed to do.”
+💬 “It’ll never take my job. It’s a stochastic parrot. It knows the code, not the business..”
 
 He pointed to a parcel by the door.
 
