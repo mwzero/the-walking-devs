@@ -10,25 +10,23 @@ image_height: 1024
 ---
 # 🧟 THE WALKING DEVS – Chronicles from the AI Apocalypse
 
-## Episode 10 – The One Who Shipped
+## Episode 10 – The Verification Tax
 
 Every evening, IT Operations spent half an hour copying ticket updates into a handover note.
 
-On Thursday, the new assistant pulled together the open tickets, their owners and the next action on each. Every line linked back to a ticket.
+On Thursday, the new assistant generated it in seconds. Every line linked back to a ticket.
 
 The Dev pulled up a chair.
 
 💬 “Show me where it got the bit about the backup.”
 
-IT Operations clicked. There it was, in the comment from the person who’d run it.
+IT Operations clicked. Then he checked the second link. Then a third, just in case. By the time he finished verifying that the AI hadn’t hallucinated a single detail, it was 6:45 PM.
 
-They checked two more links. At six, IT Operations shut his laptop and caught the train he usually watched leave from his desk.
+He watched his train leave from the window.
 
-The next morning, the AI Engineer asked how the pilot had gone.
+The next morning, the AI Engineer celebrated a 99% reduction in drafting time.
 
-The Dev set down his coffee.
-
-💬 “He caught his train. I’d use this again.”
+Nobody measured the 45 minutes spent fact-checking the draft.
 
 **What’s one small task you’d hand to AI if it meant someone on your team could go home on time?**
 
