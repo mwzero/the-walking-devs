@@ -6,7 +6,7 @@
 
 **[Read the series](https://mwzero.github.io/the-walking-devs/)** · [Meet the cast](https://mwzero.github.io/the-walking-devs/#cast) · [Original LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7536791529122779137/)
 
-Eleven illustrated stories about an IT office full of zombies trying to get work done with AI. It started on LinkedIn with a question.
+Twelve illustrated stories about an IT office full of zombies trying to get work done with AI. It started on LinkedIn with a question.
 
 > What have you actually built with all of this?
 
@@ -25,6 +25,7 @@ Eleven illustrated stories about an IT office full of zombies trying to get work
 | 09 · [The Cost of Saying Hello](episodes/09-the-cost-of-saying-hello.md) | Five agents collaborate on five words. Finance gets the bill. | [Image](images/09-the-cost-of-saying-hello.png) |
 | 10 · [The One Who Shipped](episodes/10-the-one-who-shipped.md) | An assistant prepares the shift handover. IT Operations catches his train. | [Image](images/10-the-one-who-shipped.png) |
 | 11 · [Right on Schedule](episodes/11-right-on-schedule.md) | The Dev demos his room booking app. The competition booked the room. | [Image](images/11-right-on-schedule.png) |
+| 12 · [The Handover](episodes/12-the-handover.md) | The Business Analyst brings IT a working refund app and two questions. | [Image](images/12-the-handover.png) |
 
 ## The cast
 
