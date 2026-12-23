@@ -38,3 +38,4 @@ Twelve illustrated stories about an IT office full of zombies trying to get work
 - [Episode drafts](episodes/) in English, with image alt text.
 - [Images](images/) for the cover, cast and individual episodes.
 - [Cast profiles](_data/cast.yml) used by the website.
+- [LinkedIn links](https://mwzero.github.io/the-walking-devs/linkedin.txt) with UTM tracking, generated for every episode at build time, newest first. Copy the full URL into your post.

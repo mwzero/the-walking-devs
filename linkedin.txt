@@ -1,0 +1,8 @@
+---
+layout: null
+permalink: /linkedin.txt
+---
+{% assign episodes = site.pages | where: 'layout', 'episode' | sort: 'episode' | reverse %}{% for episode in episodes %}Episode {{ episode.episode }} — {{ episode.title }}
+{{ episode.url | absolute_url }}?utm_source=linkedin&utm_medium=social&utm_campaign=episode_{{ episode.episode }}
+
+{% endfor %}
